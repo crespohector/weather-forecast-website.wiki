@@ -3,10 +3,12 @@
 ## API documentation
 
 * `GET- https://api.weather.gov/gridpoints/{office}/{grid X},{grid Y}/forecast - returns forecast of the current day and the next 7 days`
-> * `_Example_: https://api.weather.gov/gridpoints/TOP/31,80/forecast`
+> * _Example_: `https://api.weather.gov/gridpoints/TOP/31,80/forecast`
 
 * `GET- https://api.weather.gov/points/{latitude},{longitude}` - returns gridpoint location of the latitude and longitude`
-> * `_Example_: https://api.weather.gov/points/39.7456,-97.0892`
+> * _Example_: `https://api.weather.gov/points/39.7456,-97.0892`
+
+***
 
 ## Wireframes and Frontend routes
 
